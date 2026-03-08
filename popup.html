@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Auto Scroll</title>
+  <link rel="stylesheet" href="styles/popup.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+<body class="dark-mode">
+  <div class="container">
+    <header>
+      <h1>Smart Auto Scroll</h1>
+      <div class="coffee-link">
+        <a href="https://www.buymeacoffee.com/smartautoscroll" target="_blank" title="Support this extension">
+          <span class="material-symbols-rounded">coffee</span>
+        </a>
+      </div>
+    </header>
+
+    <div class="content">
+      <div class="status-indicator">
+        <div class="indicator-dot"></div>
+        <span id="status-text">Inactive</span>
+      </div>
+
+      <div class="speed-control">
+        <label for="speed-slider">Scroll Speed</label>
+        <div class="slider-container">
+          <input type="range" id="speed-slider" min="1" max="10" value="3">
+          <div class="speed-value" id="speed-value">3</div>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="start-btn" class="primary-btn">
+          <span class="material-symbols-rounded">play_arrow</span>
+          Start
+        </button>
+        <button id="stop-btn" class="secondary-btn" disabled>
+          <span class="material-symbols-rounded">pause</span>
+          Pause
+        </button>
+      </div>
+
+      <div class="progress-section">
+        <div class="progress-label">Reading Progress</div>
+        <div class="progress-bar-container">
+          <div class="progress-bar" id="reading-progress"></div>
+        </div>
+        <div class="progress-value" id="progress-percentage">0%</div>
+      </div>
+
+      <div class="advanced-settings">
+        <div class="settings-header">
+          <span class="material-symbols-rounded">settings</span>
+          <h3>Advanced Settings</h3>
+        </div>
+        <div class="settings-content">
+          <div class="setting-item">
+            <label for="smooth-scroll">Smooth Scrolling</label>
+            <label class="switch">
+              <input type="checkbox" id="smooth-scroll" checked>
+              <span class="slider round"></span>
+            </label>
+          </div>
+          <div class="setting-item">
+            <label for="auto-pause">Auto-pause at end of paragraphs</label>
+            <label class="switch">
+              <input type="checkbox" id="auto-pause">
+              <span class="slider round"></span>
+            </label>
+          </div>
+          <div class="setting-item">
+            <label for="save-site-preferences">Remember settings per site</label>
+            <label class="switch">
+              <input type="checkbox" id="save-site-preferences" checked>
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="shortcuts">
+        <span class="shortcut-label">Shortcuts:</span>
+        <span class="shortcut-key">Alt+S</span> to toggle
+        <span class="shortcut-key">Alt+↑/↓</span> to adjust speed
+      </div>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
